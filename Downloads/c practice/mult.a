@@ -1,9 +1,9 @@
 #include<stdio.h>
-int main() {
+int main () {
     int i;
-    int mul=2;
-    for(i=1;i<=10;i++){
-        printf("%d x %d=%d");
+    int mul=526;
+    for(i=1;i<=10;i++) {
+        printf("%d x %d=%d\n",mul,i,mul*i);
     }
-    return o;
-    }
+    return 0;
+}
