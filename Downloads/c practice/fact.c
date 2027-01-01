@@ -1,15 +1,24 @@
+
+//write a program to calculate the factorial of given number
+// 5 -> 5 * 4 * 3 * 2 * 1; -> 120 
+//  5 * 4 = 20
+// 20 * 3 = 60 
+// 60 *2 = 120 
+// 120 * 1 = 120 
+
 #include<stdio.h>
 int main() {
     int n;
-    unsigned long long factorial =1;
-    printf("Enter a non-negative integer:");
-    if (scanf("%d", &n) !=1 || n<0){
-        return 1;
-    for (int i=1; i<=n; i++) {
-        factorial *= (unsigned long long)i;
+    int fact = 1;  // 1 2 6 
+    printf("enter your number");
+    scanf("%d",&n);
+    for(int i = 1; i<=n;i++){
+        fact = fact * i;
     }
-    printf("factorial of %d = %d\n,n,factoroial");
-    return 0;
+    printf("%d\n", fact);
+    
     }
-    }
+
+    // 
+
     
